@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1165,
+  "structure": "umbrella",
+  "slug": "kitchenrenovationnorthbrisbane-117",
+  "project": "kitchen-renovations-north-brisbane-questions-to-ask-85a58ee087f",
+  "parent_t1_ref": "kitchenrenovationnorthbrisbane-158",
+  "node_role": "feeder",
+  "money_target": "kitchenrenovationnorthbrisbane.com.au",
+  "primary_kw": "kitchen renovations north brisbane questions to ask",
+  "intended_url": "https://sites-e470-2.web.app/kitchen-renovations-north-brisbane-questions-to-ask-85a58ee087f/",
+  "tier": "T2",
+  "writeback_nonce": "4cbcbbb9ec2b6d7b",
+  "links": [
+    {
+      "target_url": "http://kitchen-renovations-north-brisbane-how-to-choose-2f98f399fb5793.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "anchor": "http://kitchen-renovations-north-brisbane-how-to-choose-2f98f399fb5793.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "url"
+    }
+  ]
+}
